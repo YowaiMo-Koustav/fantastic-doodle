@@ -5,6 +5,7 @@
 .agent/
 /local.properties
 local.properties
+gradle/gradle-daemon-jvm.properties
 .DS_Store
 build/
 **/build/

@@ -116,7 +116,7 @@ fun AiDirectorPanel(
             val badgeText = if (aiConfig.provider == AiProviderKind.OFFLINE_SOLVER ||
                 (aiConfig.provider != AiProviderKind.OLLAMA && aiConfig.apiKey.isBlank())
             ) {
-                "OFFLINE SOLVER"
+                "BUILT-IN AI"
             } else {
                 aiConfig.provider.name
             }

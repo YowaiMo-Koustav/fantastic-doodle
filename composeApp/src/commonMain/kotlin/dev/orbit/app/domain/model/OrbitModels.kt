@@ -265,7 +265,7 @@ enum class AiProviderKind(
     val defaultBaseUrl: String,
 ) {
     OFFLINE_SOLVER(
-        label = "Built-in Offline Astrophysics AI",
+        label = "Built-in Astrophysics AI (No Key Required)",
         defaultModel = "orbit-deterministic-v1",
         defaultBaseUrl = "",
     ),
